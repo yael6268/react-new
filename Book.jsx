@@ -1,0 +1,9 @@
+export const Book = (props) => {
+    const { book } = props;
+
+    return <li>
+    <h3> { book.title } </h3>
+    <p> { book.description }</p>
+    <p>{ book.status }</p>
+    </li>
+}
